@@ -1,0 +1,36 @@
+<!doctype html>
+<html><head><meta name="viewport" content="width=device-width,initial-scale=1"><title>My Digital Twin</title>
+<style>
+body{font:16px system-ui;max-width:900px;margin:24px auto;padding:0 16px;background:#0b1220;color:#eef2ff}
+main{display:grid;grid-template-columns:270px 1fr;gap:18px}section{background:#131e31;border:1px solid #2c3c56;border-radius:16px;padding:16px}
+#portrait{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px;background:#1d293b}
+textarea,input,button{font:inherit;padding:11px;border-radius:9px;border:1px solid #455875;box-sizing:border-box}
+textarea{width:100%;min-height:80px;background:#0b1220;color:white}input{max-width:100%;background:#0b1220;color:white}
+button{background:#2563eb;color:white;cursor:pointer;margin:4px 3px 4px 0}#log{height:300px;overflow:auto;white-space:pre-wrap;background:#0b1220;border-radius:10px;padding:12px}
+.muted{color:#aab8ce;font-size:.9rem}.row{margin:10px 0}.pill{display:inline-block;border:1px solid #455875;border-radius:99px;padding:4px 8px;font-size:.8rem;margin:2px}
+@media(max-width:650px){main{grid-template-columns:1fr}#portrait{max-height:360px}}
+</style></head><body>
+<h1>My Digital Twin</h1><p class="muted">Portrait · conversational AI · optional own-voice output</p>
+<main><section><img id="portrait" alt="Your portrait">
+<div class="row"><input type="file" id="avatarFile" accept="image/png,image/jpeg,image/webp"><button onclick="uploadAvatar()">Save portrait</button></div>
+<p class="muted">This starter displays a still portrait. Live mouth animation requires an additional avatar service.</p><hr>
+<h3>Clone your voice</h3><p class="muted">Upload a clean 1–3 minute sample of your own voice.</p>
+<input id="voiceName" value="My Digital Twin Voice"><div class="row"><input type="file" id="voiceFile" accept="audio/*"></div>
+<button onclick="cloneVoice()">Create voice clone</button><p id="voiceStatus" class="muted"></p></section>
+<section><span class="pill" id="aiStatus">Checking AI…</span><span class="pill" id="ttsStatus">Checking voice…</span>
+<div id="log" aria-live="polite">Twin: Hello! Configure the AI provider to start a conversation.</div>
+<div class="row"><textarea id="message" placeholder="Type a message or use the microphone…"></textarea></div>
+<button onclick="sendText()">Send</button><button id="mic" onclick="toggleMic()">🎙 Speak</button>
+<label class="muted"><input type="checkbox" id="speakReplies" checked> Speak replies aloud</label>
+<p class="muted">Microphone transcription uses the browser Web Speech API where supported (often Chrome). A secure context may be required.</p></section></main>
+<script>
+const log=document.getElementById('log');let recognition=null,listening=false;
+function line(w,t){log.textContent+='\n\n'+w+': '+t;log.scrollTop=log.scrollHeight}
+async function status(){try{let s=await(await fetch('/api/status')).json();document.getElementById('aiStatus').textContent=s.openai_configured?'AI configured':'AI key missing';document.getElementById('ttsStatus').textContent=s.elevenlabs_configured?'Voice provider configured':'Voice key missing';if(s.avatar_uploaded)document.getElementById('portrait').src='/api/avatar?'+Date.now()}catch(e){}}
+async function uploadAvatar(){let f=document.getElementById('avatarFile').files[0];if(!f)return alert('Choose your portrait first');let d=new FormData();d.append('image',f);let r=await fetch('/api/avatar',{method:'POST',body:d});let j=await r.json();if(!r.ok)return alert(j.detail||'Upload failed');document.getElementById('portrait').src='/api/avatar?'+Date.now();line('System','Portrait saved locally')}
+async function cloneVoice(){let f=document.getElementById('voiceFile').files[0];if(!f)return alert('Choose a voice sample');let d=new FormData();d.append('audio',f);d.append('name',document.getElementById('voiceName').value);let o=document.getElementById('voiceStatus');o.textContent='Uploading…';try{let r=await fetch('/api/voice/clone',{method:'POST',body:d});let j=await r.json();o.textContent=r.ok?'Voice ID: '+j.voice_id+'. Copy this ID to ELEVENLABS_VOICE_ID in .env and restart.':(j.detail||'Failed')}catch(e){o.textContent=String(e)}}
+async function sendText(){let b=document.getElementById('message'),text=b.value.trim();if(!text)return;b.value='';line('You',text);try{let r=await fetch('/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({message:text})});let j=await r.json();if(!r.ok){line('Setup needed',j.detail||'AI request failed');return}line('Twin',j.reply);if(document.getElementById('speakReplies').checked)await speak(j.reply)}catch(e){line('Error',String(e))}}
+async function speak(text){try{let r=await fetch('/api/voice/speak',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text})});let j=await r.json();if(r.ok&&j.audio_url){await new Audio(j.audio_url).play();return}}catch(e){}if('speechSynthesis'in window){let u=new SpeechSynthesisUtterance(text);u.lang='en-IN';speechSynthesis.speak(u)}}
+function toggleMic(){const SR=window.SpeechRecognition||window.webkitSpeechRecognition;if(!SR)return alert('Speech recognition unsupported here; type your message instead.');if(listening){recognition.stop();return}recognition=new SR();recognition.lang='en-IN';recognition.interimResults=false;recognition.maxAlternatives=1;recognition.onresult=e=>{document.getElementById('message').value=e.results[0][0].transcript;sendText()};recognition.onerror=e=>line('Microphone','Speech error: '+e.error);recognition.onend=()=>{listening=false;document.getElementById('mic').textContent='🎙 Speak'};listening=true;document.getElementById('mic').textContent='Stop listening';recognition.start()}
+status();
+</script></body></html>
