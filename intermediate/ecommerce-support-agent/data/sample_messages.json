@@ -1,0 +1,8 @@
+[
+  {"id": "C1", "customer": "Rahul", "message": "I want refund of 2000, product broken, very angry, arrived yesterday", "amount": 2000, "days_since_delivery": 2, "has_bill": true},
+  {"id": "C2", "customer": "Priya", "message": "Where is my order? It has been 4 days", "amount": 0, "days_since_delivery": 4, "has_bill": true},
+  {"id": "C3", "customer": "Amit", "message": "I want to return because I changed my mind, product unused, day 3", "amount": 500, "days_since_delivery": 3, "has_bill": true},
+  {"id": "C4", "customer": "Neha", "message": "Product is broken, I want refund of 800, day 10, I have bill", "amount": 800, "days_since_delivery": 10, "has_bill": true},
+  {"id": "C5", "customer": "Vikram", "message": "Can you tell me size of this shirt? Is it cotton?", "amount": 0, "days_since_delivery": 0, "has_bill": false},
+  {"id": "C6", "customer": "Sana", "message": "I want refund after 20 days, no bill, I just don't like it", "amount": 600, "days_since_delivery": 20, "has_bill": false}
+]
