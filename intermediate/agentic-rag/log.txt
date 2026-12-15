@@ -1,0 +1,19 @@
+[2026-12-07 19:48:10] INFO - App started - Agentic RAG v1.0
+[2026-12-07 19:48:12] INFO - DEMO_MODE=True - keyword retriever, no embeddings needed
+[2026-12-07 19:48:18] INFO - Docs loaded - chunks=24
+[2026-12-07 19:48:22] INFO - User Q: Who led the Maratha navy?
+[2026-12-07 19:48:22] INFO - Orchestrator: Decide search = YES (needs facts)
+[2026-12-07 19:48:22] INFO - Rewriter: queries=['Maratha navy leader', 'Kanhoji Angre Maratha navy', 'Maratha navy commander']
+[2026-12-07 19:48:22] INFO - Retriever: top_chunks=3, best_score=0.92
+[2026-12-07 19:48:24] INFO - Answerer done - citations=2
+[2026-12-07 19:48:24] INFO - Orchestrator done - total_time=2.1s, retries=0
+[2026-12-15 16:19:55] INFO - User Q: Who led the Maratha navy?
+[2026-12-15 16:19:55] INFO - Orchestrator: Decide search = YES
+[2026-12-15 16:19:55] INFO - Rewriter: queries=['Who led the Maratha navy?', 'rewritten query one', 'rewritten query two']
+[2026-12-15 16:19:55] INFO - Retriever: top_chunks=1, best_score=0.67
+[2026-12-15 16:19:55] INFO - Answerer done - citations=1
+[2026-12-15 16:24:05] INFO - User Q: Who led the Maratha navy?
+[2026-12-15 16:24:05] INFO - Orchestrator: Decide search = YES
+[2026-12-15 16:24:05] INFO - Rewriter: queries=['Who led the Maratha navy?', 'rewritten query one', 'rewritten query two']
+[2026-12-15 16:24:05] INFO - Retriever: top_chunks=2, best_score=0.67
+[2026-12-15 16:24:05] INFO - Answerer done - citations=2
