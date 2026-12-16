@@ -13,11 +13,11 @@ if st.button("🔍 Scan Repo", type="primary", use_container_width=True):
 if "r" in st.session_state:
     r = st.session_state.r
     st.subheader("🗺️ Architecture")
-    st.write(r["mapped"]["architecture"])
-    st.write(r["explained"]["summary"])
+    st.markdown(str(r["mapped"]["architecture"]))
+    st.markdown(str(r["explained"]["summary"]))
     st.subheader("📄 Files")
     for e in r["explained"]["explanations"]:
-        st.write(f"**{e['file']}** - {e['explanation']}")
+        st.markdown(f"**{e['file']}** - {e['explanation']}")
     st.subheader("❓ Ask About Code")
     q = st.text_input("Ask", value="Where is login?", key="q")
     if st.button("Ask"):

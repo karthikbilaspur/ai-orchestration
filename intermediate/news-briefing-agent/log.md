@@ -18,3 +18,15 @@
 pytest -v
 4 passed
 ```
+[01:03:56] INFO - Orchestrator started - topics=['AI', 'Maratha History', 'Indian Cinema', 'Fitness']
+[01:03:56] INFO - Fetcher done - total_stories=9
+[01:03:56] INFO - Deduper: removed 1
+[01:03:56] INFO - Summarizer: briefs=4
+[01:04:12] INFO - Orchestrator started - topics=['AI', 'Maratha History', 'Indian Cinema', 'Fitness']
+[01:04:12] INFO - Fetcher done - total_stories=9
+[01:04:12] INFO - Deduper: removed 1
+[01:04:12] INFO - Summarizer: briefs=4
+[01:04:55] INFO - Orchestrator started - topics=['AI', 'Maratha History', 'Indian Cinema', 'Fitness']
+[01:04:55] INFO - Fetcher done - total_stories=9
+[01:04:55] INFO - Deduper: removed 1
+[01:04:55] INFO - Summarizer: briefs=4

@@ -1,8 +1,10 @@
 from agents.llm_client import LLMClient
 from agents.prompts import SUMMARIZER_SYSTEM
 class Summarizer:
-    def __init__(self, client=None): self.client = client or LLMClient()
-    def run(self, topic: str, stories: list) -> dict:
+    def __init__(self, client: LLMClient | None = None) -> None:
+        self.client: LLMClient = client or LLMClient()
+
+    def run(self, topic: str, stories: list[dict[str, str]]) -> dict[str, object]:
         ctx = "\n".join([f"- {s['title']} ({s['source']}): {s['text']}" for s in stories[:5]])
         raw = self.client.complete(SUMMARIZER_SYSTEM, f"Topic: {topic}\n{ctx}")
         if self.client.demo:

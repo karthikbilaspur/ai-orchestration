@@ -5,9 +5,10 @@ st.title("📰 News Briefing Agent")
 st.caption("Pick 4 topics → Dedupe → 1-page brief per topic → One digest, equal space")
 defaults = ["AI", "Maratha History", "Indian Cinema", "Fitness"]
 cols = st.columns(4)
-topics = []
+topics: list[str] = []
 for i, col in enumerate(cols):
-    topics.append(col.text_input(f"Topic {i+1}", value=defaults[i]))
+    topic = col.text_input(f"Topic {i+1}", value=defaults[i])
+    topics.append(topic)
 if st.button("📰 Generate Digest", type="primary", use_container_width=True):
     with st.spinner("Fetching + deduping + summarizing..."):
         r = BriefingOrchestrator().run(topics)
