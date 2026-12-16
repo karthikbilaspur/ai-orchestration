@@ -1,0 +1,11 @@
+[
+  {"topic": "AI", "title": "New AI model can write scripts faster", "source": "Tech Daily", "url": "https://example.com/ai1", "text": "A new AI model helps writers draft scripts faster. Writers say it saves research time but voice still matters."},
+  {"topic": "AI", "title": "New AI model can write scripts faster", "source": "Tech Daily Copy", "url": "https://example.com/ai1", "text": "A new AI model helps writers draft scripts faster. Writers say it saves research time but voice still matters."},
+  {"topic": "AI", "title": "AI agents now do multi-step tasks", "source": "AI Weekly", "url": "https://example.com/ai2", "text": "Agents can now plan, use tools, and check their own work. Companies are testing them for support and research."},
+  {"topic": "Maratha History", "title": "New book on Kanhoji Angre released", "source": "History Post", "url": "https://example.com/m1", "text": "A new book on Kanhoji Angre, commander of Maratha navy, details how he defended Konkan coast."},
+  {"topic": "Maratha History", "title": "Fort restoration in Konkan begins", "source": "Heritage News", "url": "https://example.com/m2", "text": "Restoration of coastal forts in Konkan has begun. Historians say forts were key to Maratha navy."},
+  {"topic": "Indian Cinema", "title": "Quiet dramas find new audience on OTT", "source": "Cinema Talk", "url": "https://example.com/c1", "text": "Quiet character-driven dramas are finding audience on OTT. Viewers want less melodrama, more realism."},
+  {"topic": "Indian Cinema", "title": "Writers room culture grows in Mumbai", "source": "Cinema Talk", "url": "https://example.com/c2", "text": "Mumbai writers rooms are growing. Directors now hire 3-4 writers per show instead of one."},
+  {"topic": "Fitness", "title": "Bodyweight training beats gym for beginners", "source": "Fit Life", "url": "https://example.com/f1", "text": "Study says bodyweight progressions help beginners stick to habit. Plank variations beat longer holds."},
+  {"topic": "Fitness", "title": "Plank variations beat longer holds", "source": "Fit Life", "url": "https://example.com/f2", "text": "Experts say harder plank variations beat holding longer. Progress by variation, not time."}
+]
