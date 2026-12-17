@@ -1,0 +1,170 @@
+[
+  {
+    "date": "2026-12-14",
+    "type": "workout",
+    "exercise": "High Plank",
+    "value": 60,
+    "unit": "sec",
+    "notes": "Good core stability"
+  },
+  {
+    "date": "2026-12-14",
+    "type": "food",
+    "exercise": "Breakfast",
+    "value": 350,
+    "unit": "kcal",
+    "notes": "Oats, banana and milk"
+  },
+  {
+    "date": "2026-12-14",
+    "type": "water",
+    "exercise": "Water",
+    "value": 2000,
+    "unit": "ml",
+    "notes": "Daily water intake"
+  },
+  {
+    "date": "2026-12-14",
+    "type": "sleep",
+    "exercise": "Sleep",
+    "value": 7.5,
+    "unit": "hours",
+    "notes": "Good quality sleep"
+  },
+  {
+    "date": "2026-12-14",
+    "type": "habit",
+    "exercise": "Stretch",
+    "value": 1,
+    "unit": "completed",
+    "notes": "Morning stretching"
+  },
+  {
+    "date": "2026-12-15",
+    "type": "workout",
+    "exercise": "Wall Pushup",
+    "value": 15,
+    "unit": "reps",
+    "notes": "Completed planned workout"
+  },
+  {
+    "date": "2026-12-15",
+    "type": "food",
+    "exercise": "Lunch",
+    "value": 650,
+    "unit": "kcal",
+    "notes": "Rice, vegetables and dal"
+  },
+  {
+    "date": "2026-12-15",
+    "type": "water",
+    "exercise": "Water",
+    "value": 2200,
+    "unit": "ml",
+    "notes": "Regular hydration"
+  },
+  {
+    "date": "2026-12-15",
+    "type": "sleep",
+    "exercise": "Sleep",
+    "value": 7,
+    "unit": "hours",
+    "notes": "Normal sleep"
+  },
+  {
+    "date": "2026-12-15",
+    "type": "habit",
+    "exercise": "Read",
+    "value": 1,
+    "unit": "completed",
+    "notes": "Read for 20 minutes"
+  },
+  {
+    "date": "2026-12-16",
+    "type": "workout",
+    "exercise": "Squat",
+    "value": 20,
+    "unit": "reps",
+    "notes": "Completed bodyweight squats"
+  },
+  {
+    "date": "2026-12-16",
+    "type": "food",
+    "exercise": "Dinner",
+    "value": 550,
+    "unit": "kcal",
+    "notes": "Balanced dinner"
+  },
+  {
+    "date": "2026-12-16",
+    "type": "water",
+    "exercise": "Water",
+    "value": 2500,
+    "unit": "ml",
+    "notes": "Met hydration target"
+  },
+  {
+    "date": "2026-12-16",
+    "type": "sleep",
+    "exercise": "Sleep",
+    "value": 8,
+    "unit": "hours",
+    "notes": "Restful sleep"
+  },
+  {
+    "date": "2026-12-16",
+    "type": "habit",
+    "exercise": "Walk",
+    "value": 1,
+    "unit": "completed",
+    "notes": "Evening walk"
+  },
+  {
+    "date": "2026-12-17",
+    "type": "workout",
+    "exercise": "High Plank",
+    "value": 90,
+    "unit": "sec",
+    "notes": "Reached plank target"
+  },
+  {
+    "date": "2026-12-17",
+    "type": "food",
+    "exercise": "Breakfast",
+    "value": 400,
+    "unit": "kcal",
+    "notes": "Eggs, toast and fruit"
+  },
+  {
+    "date": "2026-12-17",
+    "type": "water",
+    "exercise": "Water",
+    "value": 1500,
+    "unit": "ml",
+    "notes": "Partial daily intake"
+  },
+  {
+    "date": "2026-12-17",
+    "type": "habit",
+    "exercise": "Drink water",
+    "value": 1,
+    "unit": "completed",
+    "notes": "Hydration habit completed"
+  },
+  {
+    "date": "2026-12-17",
+    "type": "food",
+    "exercise": "luch ",
+    "value": 400.0,
+    "unit": "kcal",
+    "notes": "abcdjdkss"
+  },
+  {
+    "date": "2026-12-17",
+    "type": "habit",
+    "exercise": "Sleep on time",
+    "value": 1.0,
+    "unit": "completed",
+    "notes": "hdkef"
+  }
+]

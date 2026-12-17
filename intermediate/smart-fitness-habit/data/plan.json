@@ -1,0 +1,47 @@
+
+{
+  "weekly_plan": [
+    {
+      "day": "Mon",
+      "exercise": "High Plank",
+      "target": 90,
+      "unit": "sec"
+    },
+    {
+      "day": "Tue",
+      "exercise": "Wall Pushup",
+      "target": 15,
+      "unit": "reps"
+    },
+    {
+      "day": "Wed",
+      "exercise": "Squat",
+      "target": 20,
+      "unit": "reps"
+    },
+    {
+      "day": "Thu",
+      "exercise": "High Plank",
+      "target": 90,
+      "unit": "sec"
+    },
+    {
+      "day": "Fri",
+      "exercise": "Wall Pushup",
+      "target": 15,
+      "unit": "reps"
+    },
+    {
+      "day": "Sat",
+      "exercise": "Squat",
+      "target": 25,
+      "unit": "reps"
+    },
+    {
+      "day": "Sun",
+      "exercise": "Walking",
+      "target": 30,
+      "unit": "min"
+    }
+  ]
+}

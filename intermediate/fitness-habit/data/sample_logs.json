@@ -1,0 +1,12 @@
+[
+  {"date": "2026-12-01", "type": "workout", "exercise": "High Plank", "value": 75, "unit": "sec"},
+  {"date": "2026-12-02", "type": "workout", "exercise": "High Plank", "value": 90, "unit": "sec"},
+  {"date": "2026-12-02", "type": "workout", "exercise": "Wall Pushup", "value": 15, "unit": "reps"},
+  {"date": "2026-12-03", "type": "workout", "exercise": "High Plank", "value": 90, "unit": "sec"},
+  {"date": "2026-12-03", "type": "food", "exercise": "Lunch", "value": 650, "unit": "kcal"},
+  {"date": "2026-12-04", "type": "workout", "exercise": "Wall Pushup", "value": 15, "unit": "reps"},
+  {"date": "2026-12-05", "type": "workout", "exercise": "High Plank", "value": 85, "unit": "sec"},
+  {"date": "2026-12-06", "type": "workout", "exercise": "High Plank", "value": 90, "unit": "sec"},
+  {"date": "2026-12-06", "type": "workout", "exercise": "Wall Pushup", "value": 15, "unit": "reps"},
+  {"date": "2026-12-07", "type": "workout", "exercise": "High Plank", "value": 90, "unit": "sec"}
+]

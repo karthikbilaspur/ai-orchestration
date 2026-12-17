@@ -1,0 +1,8 @@
+[
+  {"id": "E1", "from": "boss@company.com", "subject": "URGENT: Client deck needed by today 5pm", "body": "Please send the client deck by today 5pm, client is waiting. This is urgent."},
+  {"id": "E2", "from": "arya@gmail.com", "subject": "Coffee tomorrow?", "body": "Hey, are you free for coffee tomorrow at 11? Let me know."},
+  {"id": "E3", "from": "newsletter@news.com", "subject": "Weekly newsletter - top stories", "body": "Here are this week's top stories for you to read when free."},
+  {"id": "E4", "from": "winner@lottery.com", "subject": "You won $1,000,000! Click now", "body": "Congratulations! You won lottery! Click link to claim prize now!!!"},
+  {"id": "E5", "from": "client@client.com", "subject": "Meeting reschedule request", "body": "Can we move tomorrow's meeting? Please reply with new time."},
+  {"id": "E6", "from": "team@company.com", "subject": "FYI: Office closed Friday", "body": "Just FYI, office will be closed Friday for maintenance."}
+]

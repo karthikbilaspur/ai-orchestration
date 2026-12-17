@@ -1,0 +1,9 @@
+{
+  "weekly_plan": [
+    {"day": "Mon", "exercise": "High Plank", "target": 90, "unit": "sec"},
+    {"day": "Tue", "exercise": "Wall Pushup", "target": 15, "unit": "reps"},
+    {"day": "Wed", "exercise": "High Plank", "target": 90, "unit": "sec"},
+    {"day": "Thu", "exercise": "Wall Pushup", "target": 15, "unit": "reps"},
+    {"day": "Fri", "exercise": "High Plank", "target": 90, "unit": "sec"}
+  ]
+}

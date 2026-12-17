@@ -1,0 +1,7 @@
+[
+  {"id": "M1", "title": "Team Sync", "date": "2026-12-08", "start": "10:00", "end": "11:00"},
+  {"id": "M2", "title": "Client Call", "date": "2026-12-08", "start": "10:30", "end": "11:30"},
+  {"id": "M3", "title": "Lunch with Arya", "date": "2026-12-08", "start": "13:00", "end": "14:00"},
+  {"id": "M4", "title": "Focus - Writing", "date": "2026-12-08", "start": "15:00", "end": "17:00"},
+  {"id": "M5", "title": "Gym", "date": "2026-12-09", "start": "07:00", "end": "08:00"}
+]
