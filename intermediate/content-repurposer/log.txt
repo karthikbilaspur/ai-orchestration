@@ -1,0 +1,13 @@
+[2026-12-07 19:35:10] INFO - App started - Content Repurposer v1.0
+[2026-12-07 19:35:12] INFO - DEMO_MODE=True
+[2026-12-07 19:35:18] INFO - Orchestrator started - input_len=1850 chars - parallel agents=3
+[2026-12-07 19:35:18] INFO - TweetAgent started
+[2026-12-07 19:35:18] INFO - YouTubeAgent started
+[2026-12-07 19:35:18] INFO - InstagramAgent started
+[2026-12-07 19:35:21] INFO - TweetAgent done - tweets=6
+[2026-12-07 19:35:21] INFO - YouTubeAgent done - sections=4
+[2026-12-07 19:35:22] INFO - InstagramAgent done - caption_len=420 chars
+[2026-12-07 19:35:22] INFO - Orchestrator done - total_time=4.2s
+[2026-12-07 19:35:22] INFO - All outputs saved to output/repurposed.md
+[2026-12-17 14:00:17] INFO - Orchestrator started - input_len=241 - parallel agents=3
+[2026-12-17 14:00:17] INFO - Orchestrator done - total_time=0.1s

@@ -1,0 +1,10 @@
+[2026-12-07 19:36:10] INFO - App started - Tool Assistant v1.0
+[2026-12-07 19:36:12] INFO - DEMO_MODE=True - mock weather + mock search
+[2026-12-07 19:36:20] INFO - User: Weather in Mumbai
+[2026-12-07 19:36:20] INFO - Router decided: tools=['get_weather'] args={'city': 'Mumbai'}
+[2026-12-07 19:36:20] INFO - Tool get_weather done - result_len=120
+[2026-12-07 19:36:22] INFO - Responder done
+[2026-12-07 19:36:30] INFO - User: Save a note: idea - cyber wrestling arena
+[2026-12-07 19:36:30] INFO - Router decided: tools=['save_note']
+[2026-12-07 19:36:30] INFO - Tool save_note done - notes_count=1
+[2026-12-07 19:36:30] INFO - Responder done

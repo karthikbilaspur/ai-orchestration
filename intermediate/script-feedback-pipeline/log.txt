@@ -1,0 +1,21 @@
+[2026-12-07 19:10:12] INFO - App started - Script Feedback Pipeline v1.0
+[2026-12-07 19:10:15] INFO - DEMO_MODE=True - using mock LLM client
+[2026-12-07 19:10:22] INFO - Orchestrator started - input_len=1240 chars, focus=All
+[2026-12-07 19:10:22] INFO - Summarizer started
+[2026-12-07 19:10:24] INFO - Summarizer done - beats=5, characters=3
+[2026-12-07 19:10:24] INFO - Critic started
+[2026-12-07 19:10:27] INFO - Critic done - scores={'structure': 7, 'dialogue': 6, 'pacing': 8, 'stakes': 6}
+[2026-12-07 19:10:27] INFO - Fixer started - fixing weakest: dialogue, stakes
+[2026-12-07 19:10:30] INFO - Fixer done - rewrites=2
+[2026-12-07 19:10:30] INFO - Orchestrator done - total_time=8.1s
+[2026-12-07 19:10:30] INFO - Final notes generated - saved to output/final_notes.md
+[2026-12-17 14:19:53] INFO - Orchestrator started - input_len=175 chars, focus=All
+[2026-12-17 14:19:54] INFO - Summarizer done
+[2026-12-17 14:19:55] INFO - Critic done - scores={'structure': 7, 'dialogue': 6, 'pacing': 8, 'stakes': 6}
+[2026-12-17 14:19:55] INFO - Fixer done
+[2026-12-17 14:19:55] INFO - Orchestrator done - total_time=1.7s
+[2026-12-17 14:22:02] INFO - Orchestrator started - input_len=175 chars, focus=All
+[2026-12-17 14:22:02] INFO - Summarizer done
+[2026-12-17 14:22:02] INFO - Critic done - scores={'structure': 7, 'dialogue': 6, 'pacing': 8, 'stakes': 6}
+[2026-12-17 14:22:02] INFO - Fixer done
+[2026-12-17 14:22:02] INFO - Orchestrator done - total_time=0.0s
