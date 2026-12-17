@@ -19,3 +19,11 @@
 pytest -v
 4 passed
 ```
+[00:39:55] INFO - Orchestrator started - topic='Should writers use AI?'
+[00:39:55] INFO - Debaters done - 3 arguments
+[00:39:55] INFO - Moderator done
+[00:39:55] INFO - Judge done - Winner=Practical
+[00:40:08] INFO - Orchestrator started - topic='Should writers use AI?'
+[00:40:08] INFO - Debaters done - 3 arguments
+[00:40:08] INFO - Moderator done
+[00:40:08] INFO - Judge done - Winner=Practical

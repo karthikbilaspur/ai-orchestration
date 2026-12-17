@@ -2,12 +2,12 @@ from agents.llm_client import LLMClient
 from agents.prompts import SYNTHESIZER_SYSTEM
 
 class SynthesizerAgent:
-    def __init__(self, client=None):
+    def __init__(self, client: LLMClient | None = None):
         self.client = client or LLMClient()
 
-    def run(self, topic: str, search_results: dict) -> dict:
+    def run(self, topic: str, search_results: dict[str, list[dict[str, object]]]) -> dict[str, str]:
         # Flatten results into readable context
-        parts = []
+        parts: list[str] = []
         for q, items in search_results.items():
             parts.append(f"\nQUERY: {q}")
             for it in items:

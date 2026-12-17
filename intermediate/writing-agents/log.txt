@@ -9,3 +9,8 @@
 [2026-12-07 19:22:26] INFO - Synthesizer done - brief_len=1840 chars
 [2026-12-07 19:22:26] INFO - Orchestrator done - total_time=8.4s
 [2026-12-07 19:22:26] INFO - Final brief saved to output/brief.md
+[2026-12-18 00:59:36] INFO - Orchestrator started - topic='Maratha navy'
+[2026-12-18 00:59:36] INFO - Planner done - queries=4
+[2026-12-18 00:59:36] INFO - Searcher done - total_results=12
+[2026-12-18 00:59:36] INFO - Synthesizer done
+[2026-12-18 00:59:36] INFO - Orchestrator done - total_time=0.1s

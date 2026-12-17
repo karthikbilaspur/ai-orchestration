@@ -15,10 +15,10 @@ if st.button("⚡ Start Debate", type="primary", use_container_width=True):
     for col, role in zip(cols, ["Pro", "Con", "Practical"]):
         with col:
             st.subheader(f"{role} ({r['judged']['scored'][role]['scores']['total']}/30)")
-            st.write(r["debates"][role]["argument"])
+            st.markdown(str(r["debates"][role]["argument"]))
     st.subheader("🎤 Moderator")
     st.info(r["moderator"]["summary"])
     st.subheader(f"🏆 Judge Verdict: {r['winner']} wins")
     for role, s in r["judged"]["scores"].items():
-        st.write(f"- **{role}**: Logic {s['logic']} | Evidence {s['evidence']} | Clarity {s['clarity']} = **{s['total']}/30**")
+        st.markdown(f"- **{role}**: Logic {s['logic']} | Evidence {s['evidence']} | Clarity {s['clarity']} = **{s['total']}/30**")
     st.download_button("⬇️ Download Full Debate (.md)", r["transcript"], file_name="debate.md")

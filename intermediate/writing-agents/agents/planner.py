@@ -1,11 +1,13 @@
+from typing import Optional
+
 from agents.llm_client import LLMClient
 from agents.prompts import PLANNER_SYSTEM
 
 class PlannerAgent:
-    def __init__(self, client=None):
+    def __init__(self, client: Optional[LLMClient] = None):
         self.client = client or LLMClient()
 
-    def run(self, topic: str) -> list:
+    def run(self, topic: str) -> list[str]:
         if not topic or len(topic.strip()) < 3:
             raise ValueError("Topic too short - enter at least 3 characters")
         raw = self.client.complete(PLANNER_SYSTEM, f"Topic: {topic}")
@@ -13,9 +15,9 @@ class PlannerAgent:
         return queries
 
     @staticmethod
-    def parse_queries(raw: str, topic: str) -> list:
+    def parse_queries(raw: str, topic: str) -> list[str]:
         lines = [l.strip() for l in raw.splitlines() if l.strip()]
-        queries = []
+        queries: list[str] = []
         for line in lines:
             # strip "1. " / "- " prefixes
             cleaned = line.lstrip("0123456789.-) ").strip()

@@ -3,11 +3,13 @@
 Topic in -> Planner splits into 4 queries -> Parallel Search -> Synthesizer merges into 1-page brief.
 
 ## What it does
-1. **Planner Agent** - Breaks topic into 4 sub-queries (history, people, conflict, visual details)
-2. **Searcher** - Runs queries in parallel (mock search in DEMO mode, Tavily/Google in real mode)
-3. **Synthesizer Agent** - Merges results into a 1-page writer's brief with facts + story hooks + what NOT to get wrong
+
+1. Planner Agent - Breaks topic into 4 sub-queries (history, people, conflict, visual details)
+2. Searcher - Runs queries in parallel (mock search in DEMO mode, Tavily/Google in real mode)
+3. Synthesizer Agent - Merges results into a 1-page writer's brief with facts + story hooks + what NOT to get wrong
 
 ## Setup
+
 ```bash
 pip install -r requirements.txt
 cp .env.example .env
@@ -16,12 +18,14 @@ streamlit run app.py
 ```
 
 ## Run Tests
+
 ```bash
 pytest -v
 ```
 
 ## Structure
-```
+
+```text
 app.py - Streamlit UI
 agents/
   planner.py
@@ -44,11 +48,13 @@ README.md
 ```
 
 ## How to use
+
 1. Enter topic e.g. "Maratha navy" or "Mumbai chawl in 1980s"
 2. Click Research
 3. Get 1-page brief + sources + story hooks
 4. Download as .md
 
 ## Notes
+
 - DEMO_MODE=true works without API key (mock search + mock LLM)
 - In real mode, plug Tavily API in searcher.py

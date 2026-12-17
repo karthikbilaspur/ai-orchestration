@@ -20,13 +20,13 @@ if run:
         st.success(f"Done in {result['elapsed']}s • {count_sources(result['search_results'])} sources")
         st.subheader("🧭 Research Queries")
         for q in result["queries"]:
-            st.write(f"- {q}")
+            st.markdown(f"- {q}")
         st.subheader("📄 Writer Brief")
         st.markdown(result["brief"]["raw"])
         st.subheader("🔗 Sources")
         for q, items in result["search_results"].items():
             with st.expander(q):
                 for it in items:
-                    st.write(f"**{it['title']}** — {it['snippet']}")
+                    st.markdown(f"**{it['title']}** — {it['snippet']}")
                     st.caption(it["url"])
         st.download_button("⬇️ Download Brief (.md)", result["brief"]["raw"], file_name="brief.md")
