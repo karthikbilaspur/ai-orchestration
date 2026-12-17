@@ -1,0 +1,11 @@
+[2026-12-07 19:22:10] INFO - App started - Research Agent for Writers v1.0
+[2026-12-07 19:22:12] INFO - DEMO_MODE=True - using mock LLM + mock search
+[2026-12-07 19:22:18] INFO - Orchestrator started - topic='Maratha navy'
+[2026-12-07 19:22:18] INFO - Planner started
+[2026-12-07 19:22:20] INFO - Planner done - queries=4
+[2026-12-07 19:22:20] INFO - Searcher started - parallel queries=4
+[2026-12-07 19:22:23] INFO - Searcher done - total_results=12
+[2026-12-07 19:22:23] INFO - Synthesizer started
+[2026-12-07 19:22:26] INFO - Synthesizer done - brief_len=1840 chars
+[2026-12-07 19:22:26] INFO - Orchestrator done - total_time=8.4s
+[2026-12-07 19:22:26] INFO - Final brief saved to output/brief.md
